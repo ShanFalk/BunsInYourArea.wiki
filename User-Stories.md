@@ -75,6 +75,10 @@
 
 # Reviews
 ## A. Create a review
+### As an adopter I would like to review the user from whom I adopted my bunny
+
+### Acceptance Criteria
+- [ ] 
 ## B. Read reviews
 ## C. Edit a review
 ## D. Delete a review
