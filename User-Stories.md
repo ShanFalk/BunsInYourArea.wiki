@@ -78,7 +78,7 @@
 ### As an adopter I would like to review the user from whom I adopted my bunny
 
 ### Acceptance Criteria
-- [ ] Review form only available if I have adopted from this user
+- [ ] Review form on user's profile
 - [ ] A 1 - 5 star rating system
 - [ ] Validations
 
