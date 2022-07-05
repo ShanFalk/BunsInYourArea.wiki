@@ -6,6 +6,11 @@
 * Logged out Users are redirected to the splash page after logging out
 
 # Bunnies
+* A logged in User can add a new bunny by completing the upload form and submitting it to the website
+* Anyone can see the bunnies
+* A logged in User can edit their bunny
+* A logged in user can delete their bunny
+
 # Likes
 # Reviews
 # *\*\*Bonus: AWS *\*\*
