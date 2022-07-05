@@ -101,12 +101,3 @@
 ### Acceptance Criteria
 - [ ] Review has a delete button on the edit form
 - [ ] When clicked the review is removed
-
-# Adoptions
-## A. Make an adoption
-### As a potential adopter I want to adopt a bunny
-
-### Acceptance Criteria
-- [ ] 
-
-## B. Remove an adoption
