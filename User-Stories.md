@@ -78,7 +78,35 @@
 ### As an adopter I would like to review the user from whom I adopted my bunny
 
 ### Acceptance Criteria
-- [ ] 
+- [ ] Review form only available if I have adopted from this user
+- [ ] A 1 - 5 star rating system
+- [ ] Validations
+
 ## B. Read reviews
+### As a potential adopter I want to read the reviews from other adopters 
+
+### Acceptance Criteria
+- [ ] Reviews listed on the user's profile page
+
 ## C. Edit a review
+### As an adopter I want to edit my review to change any mistakes or update with new information
+
+### Acceptance Criteria
+- [ ] Review has an edit button that when pressed opens the review form
+- [ ] Validations
+
 ## D. Delete a review
+### As an adopter I want to delete my review in case I no longer wish to leave one
+
+### Acceptance Criteria
+- [ ] Review has a delete button on the edit form
+- [ ] When clicked the review is removed
+
+# Adoptions
+## A. Make an adoption
+### As a potential adopter I want to adopt a bunny
+
+### Acceptance Criteria
+- [ ] 
+
+## B. Remove an adoption
