@@ -27,14 +27,51 @@
 
 # Bunnies
 ## A. Create a bunny
-### As a user I want to be able to add a new adoptable bunny 
+### As a user I want to be able to add a new adoptable bunny to the site
+
+### Acceptance Criteria
+- [ ] Add a bunny button
+- [ ] Add a bunny form
+- [ ] Validations
+
 ## B. Read a bunny
+### As a potential adopter I want to be able to see the details of a bunny
+
+### Acceptance Criteria
+- [ ] Click on a bunny's profile to view the details
+- [ ] All details displayed for that bunny
+
 ## C. Edit a bunny
+### As a user I want to be able to edit the details of a bunny that I have listed with the most updated information
+
+### Acceptance Criteria
+- [ ] List of adoptable bunnies in user profile
+- [ ] Edit button
+- [ ] Edit form
+- [ ] Validations
+
 ## D. Delete a bunny
+### As a user I want to be able to delete a bunny that I have listed
+
+### Acceptance Criteria
+- [ ] List of adoptable bunnies in user profile
+- [ ] Delete button
+- [ ] Confirmation
 
 # Likes
 ## A. Like a bunny
+### As a potential adopter I want to like a bunny that I am interested in
+
+### Acceptance Criteria
+- [ ] A heart button on each bunny details page that turns a different color when clicked
+- [ ] A list of liked bunnies on profile page
+
 ## B. Unlike a bunny
+### As a potential adopter I want to unlike a bunny that I am no longer interested in
+
+### Acceptance Criteria
+- [ ] The heart button can be clicked a second time to remove the color
+- [ ] The bunny no longer appears in the list of liked bunnies
 
 # Reviews
 ## A. Create a review
