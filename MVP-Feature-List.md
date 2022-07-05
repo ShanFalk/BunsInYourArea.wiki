@@ -2,4 +2,4 @@
 # Bunnies
 # Likes
 # Reviews
-# *\*\*\Bonus: AWS *\*\*\
+# *\*\*Bonus: AWS *\*\*
