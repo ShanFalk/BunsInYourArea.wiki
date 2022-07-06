@@ -6,10 +6,10 @@
 
 ## Bunnies
 * GET /api/bunnies
-* GET /api/brews/:bunId
+* GET /api/bunnies/:bunId
 * POST /api/bunnies
-* PUT /api/brews/:bunId
-* DELETE /api/brews/:bunId
+* PUT /api/bunnies/:bunId
+* DELETE /api/bunnies/:bunId
 
 ## Reviews
 * POST /api/reviews
