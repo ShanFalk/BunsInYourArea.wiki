@@ -14,15 +14,15 @@
 * A logged in User can edit their bunny
 * A logged in user can delete their bunny
 
-# Likes
-* A logged in User can like a bunny
-* A logged in User can unlike a bunny
-
 # Reviews
 * A logged in User can create a review for a User they have adopted from
 * Anyone can see the reviews for a User
 * A logged in User can edit their review
 * A logged in User can delete their review
+
+# Likes
+* A logged in User can like a bunny
+* A logged in User can unlike a bunny
 
 # *\*\*Bonus: AWS *\*\*
 * Implement AWS S3 to store User profile photo and bunny photos
