@@ -1,4 +1,4 @@
-# Splash Page [modeled after the Poshmark splash)
+# Splash Page [modeled after the Poshmark splash]
 <img width="1440" alt="Screen Shot 2022-07-05 at 7 46 39 PM" src="https://user-images.githubusercontent.com/99137811/177435847-2fc01cdb-b35d-436a-93e8-21c82301179d.png">
 
 
