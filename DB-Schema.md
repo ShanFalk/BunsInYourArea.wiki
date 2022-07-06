@@ -18,39 +18,48 @@
 | updatedAt  | DATE  | not null  |
 
 
-## Brews
+## Bunnies
 |  Column Name  | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 | id  | INT  | not null, primary key  |
-| title  | STRING  | not null, min length 3, max length 255  |
-| description | TEXT | |
-| pdfUrl | TEXT | not null |
-| price | FLOAT | not null, min 0.01, max 9.99 |
-| forSale | BOOLEAN | default true |
-| userId | INT | not null, foreign key |
+| user_id | INT | not null, foreign key |
+| name  | STRING  | not null, min length 2, max length 255  |
+| age | NUMERIC | not null, precision (4), scale(2), max 25.00 |
+| gender  | STRING  | not null, max length 6 |
+| color  | STRING  | not null, max length 30 |
+| biography | TEXT | |
+| imgUrl | TEXT | not null |
+| isAdoptable | BOOLEAN | default false |
 | createdAt  | DATE  | not null  |
 | updatedAt  | DATE  | not null  |
 
-* `userId` references `Users`
+* `user_id` references `Users`
 
 ## Reviews
 |  Column Name  | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 | id  | INT  | not null, primary key  |
+| reviewer_id | INT | not null, foreign key |
+| reviewee_id | INT | not null, foreign key |
 | rating | INT | not null, min 0, max 5 |
 | content | TEXT | not null |
-| userId | INT | not null, foreign key |
-| brewId | INT | not null, foreign key |
 | createdAt  | DATE  | not null  |
 | updatedAt  | DATE  | not null  |
 
-## Purchases
+* `reviewer_id` references `Users`
+* `reviewee_id` references `Users`
+
+## Likes
 |  Column Name  | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 | id  | INT  | not null, primary key  |
-| userId | INT | not null, foreign key |
-| brewId | INT | not null, foreign key |
+| user_id | INT | not null, foreign key |
+| bunny_id | INT | not null, foreign key |
 | createdAt  | DATE  | not null  |
+| updatedAt  | DATE  | not null  |
+
+* `user_id` references `Users`
+* `bunny_id` references `Bunnies`
 
 
 
