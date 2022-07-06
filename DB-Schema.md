@@ -11,6 +11,8 @@
 | email  | STRING  | not null, unique, min length 3, max length 255  |
 | hashedPassword  | STRING.BINARY  | not null  |
 | imgUrl | TEXT | |
+| city | STRING | not null, min length 2, max length 30 |
+| state | STRING | not null, min length 2, max length 30 |
 | biography | TEXT | |
 | createdAt  | DATE  | not null  |
 | updatedAt  | DATE  | not null  |
