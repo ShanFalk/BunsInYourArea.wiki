@@ -58,21 +58,6 @@
 - [ ] Delete button
 - [ ] Confirmation
 
-# Likes
-## A. Like a bunny
-### As a potential adopter I want to like a bunny that I am interested in
-
-### Acceptance Criteria
-- [ ] A heart button on each bunny details page that turns a different color when clicked
-- [ ] A list of liked bunnies on profile page
-
-## B. Unlike a bunny
-### As a potential adopter I want to unlike a bunny that I am no longer interested in
-
-### Acceptance Criteria
-- [ ] The heart button can be clicked a second time to remove the color
-- [ ] The bunny no longer appears in the list of liked bunnies
-
 # Reviews
 ## A. Create a review
 ### As an adopter I would like to review the user from whom I adopted my bunny
@@ -101,3 +86,18 @@
 ### Acceptance Criteria
 - [ ] Review has a delete button on the edit form
 - [ ] When clicked the review is removed
+
+# Likes
+## A. Like a bunny
+### As a potential adopter I want to like a bunny that I am interested in
+
+### Acceptance Criteria
+- [ ] A heart button on each bunny details page that turns a different color when clicked
+- [ ] A list of liked bunnies on profile page
+
+## B. Unlike a bunny
+### As a potential adopter I want to unlike a bunny that I am no longer interested in
+
+### Acceptance Criteria
+- [ ] The heart button can be clicked a second time to remove the color
+- [ ] The bunny no longer appears in the list of liked bunnies
