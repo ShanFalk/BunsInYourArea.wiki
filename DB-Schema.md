@@ -5,8 +5,8 @@
 |  Column Name  | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 | id  | INT  | not null, primary key  |
-| firstName  | STRING  | not null, unique, min length 2, max length 30  |
-| lastName  | STRING  | not null, unique, min length 2, max length 30  |
+| firstName  | STRING  | not null, min length 2, max length 30  |
+| lastName  | STRING  | not null, min length 2, max length 30  |
 | userName  | STRING  | not null, unique, min length 3, max length 30  |
 | email  | STRING  | not null, unique, min length 3, max length 255  |
 | hashedPassword  | STRING.BINARY  | not null  |
