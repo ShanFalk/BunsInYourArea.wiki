@@ -1,10 +1,15 @@
 ## Splash
+'/'
 
 ## Home
-
-## Bunny Details
+'/home'
 
 ## Profile
+'/profile/:userId'
+
+## Bunny Details
+'/bunnies/:bunId'
 
 ## About
+'/about'
 
