@@ -1,6 +1,5 @@
 
-![drawSQL-export-2022-07-07_16_00](https://user-images.githubusercontent.com/99137811/177861610-4415d1bb-6e00-4b5a-a0ac-fe18ef38e560.png)
-
+![drawSQL-export-2022-07-07_16_03](https://user-images.githubusercontent.com/99137811/177861945-0db19785-815d-44d5-8a46-cda75cd08fab.png)
 
 
 ## Users
@@ -27,8 +26,8 @@
 | user_id | INT | not null, foreign key |
 | name  | STRING  | not null, min length 2, max length 255  |
 | age | NUMERIC | not null, precision (4), scale(2), max 25.00 |
-| gender  | STRING  | not null, max length 6 |
-| color  | STRING  | not null, max length 30 |
+| sex  | STRING  | not null, max length 6 |
+| breed  | STRING  | not null, max length 30 |
 | biography | TEXT | |
 | imgUrl | TEXT | not null |
 | isAdoptable | BOOLEAN | default false |
