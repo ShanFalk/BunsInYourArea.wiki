@@ -25,7 +25,7 @@
 | id  | INT  | not null, primary key  |
 | user_id | INT | not null, foreign key |
 | name  | STRING  | not null, min length 2, max length 255  |
-| age | NUMERIC | not null, precision (4), scale(2), max 25.00 |
+| age | FLOAT | not null, max 25.00 |
 | sex  | STRING  | not null, max length 6 |
 | breed  | STRING  | not null, max length 30 |
 | biography | TEXT | |
