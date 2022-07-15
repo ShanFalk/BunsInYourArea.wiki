@@ -27,7 +27,7 @@
 
 # Bunnies
 ## A. Create a bunny
-### As a user I want to be able to add a new adoptable bunny to the site
+### As a logged in user I want to be able to add a new adoptable bunny to the site
 
 ### Acceptance Criteria
 - [ ] Add a bunny button
@@ -42,7 +42,7 @@
 - [ ] All details displayed for that bunny
 
 ## C. Edit a bunny
-### As a user I want to be able to edit the details of a bunny that I have listed with the most updated information
+### As a logged in user I want to be able to edit the details of a bunny that I have listed with the most updated information
 
 ### Acceptance Criteria
 - [ ] List of adoptable bunnies in user profile
@@ -51,7 +51,7 @@
 - [ ] Validations
 
 ## D. Delete a bunny
-### As a user I want to be able to delete a bunny that I have listed
+### As a logged in user I want to be able to delete a bunny that I have listed
 
 ### Acceptance Criteria
 - [ ] List of adoptable bunnies in user profile
@@ -60,7 +60,7 @@
 
 # Reviews
 ## A. Create a review
-### As an adopter I would like to review the user from whom I adopted my bunny
+### As a logged in user I would like to review the user from whom I adopted my bunny
 
 ### Acceptance Criteria
 - [ ] Review form on user's profile
@@ -74,14 +74,14 @@
 - [ ] Reviews listed on the user's profile page
 
 ## C. Edit a review
-### As an adopter I want to edit my review to change any mistakes or update with new information
+### As a logged in user I want to edit my review to change any mistakes or update with new information
 
 ### Acceptance Criteria
 - [ ] Review has an edit button that when pressed opens the review form
 - [ ] Validations
 
 ## D. Delete a review
-### As an adopter I want to delete my review in case I no longer wish to leave one
+### As a logged in user I want to delete my review in case I no longer wish to leave one
 
 ### Acceptance Criteria
 - [ ] Review has a delete button on the edit form
@@ -89,14 +89,14 @@
 
 # Likes
 ## A. Like a bunny
-### As a potential adopter I want to like a bunny that I am interested in
+### As a logged in user I want to like a bunny that I am interested in
 
 ### Acceptance Criteria
 - [ ] A heart button on each bunny details page that turns a different color when clicked
 - [ ] A list of liked bunnies on profile page
 
 ## B. Unlike a bunny
-### As a potential adopter I want to unlike a bunny that I am no longer interested in
+### As a logged in user I want to unlike a bunny that I am no longer interested in
 
 ### Acceptance Criteria
 - [ ] The heart button can be clicked a second time to remove the color
