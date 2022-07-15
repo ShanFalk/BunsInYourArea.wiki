@@ -1,21 +1,19 @@
 ## Users
-* POST /api/users
 * GET /api/users
 * GET /api/users/:userId
-* PUT /api/users/:userId
+* GET /api/users/:userId/likes
 
 ## Bunnies
 * GET /api/bunnies
-* GET /api/bunnies/:bunId
 * POST /api/bunnies
-* PUT /api/bunnies/:bunId
+* PUT /api/bunnies
 * DELETE /api/bunnies/:bunId
 
 ## Reviews
 * POST /api/reviews
 * DELETE /api/reviews/:reviewId
-* PUT /api/reviews/:reviewId
+* PUT /api/reviews
 
 ## Likes
 * POST /api/likes
-* DELETE /api/likes
+* DELETE /api/likes/:likeId
