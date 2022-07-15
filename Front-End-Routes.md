@@ -1,6 +1,12 @@
 ## Splash
 '/'
 
+## Log in
+'/login'
+
+## Sign up
+'/signup'
+
 ## Home
 '/home'
 
