@@ -101,3 +101,33 @@
 ### Acceptance Criteria
 - [ ] The heart button can be clicked a second time to remove the color
 - [ ] The bunny no longer appears in the list of liked bunnies
+
+# Conversations
+## A. Start a conversation
+### As a logged in user I want to start a conversation with someone who I would like to adopt a bunny from
+
+### Acceptance Criteria
+- [ ] A button on the other user's profile that says 'start conversation'
+- [ ] When clicked, a modal opens with an input for the user to type their message to the other user
+
+## B. See all conversations
+### As a logged in user I want to see all of the conversations I have
+
+### Acceptance Criteria
+- [ ] A messages button in the nav bar that appears after the user has logged in
+- [ ] After navigating to the messages page, the conversations load on the left in a column
+
+# Messages
+## A. Create a message
+### As a logged in user I would like to send a message to another user
+
+### Acceptance Criteria
+- [ ] After a conversation is initiated and the modal opens, a user can type their message and click the send button
+- [ ] A confirmation message that the message has been sent appears
+- [ ] Note: Messages can also be created from the user's messages page after the conversation has been initiated
+
+## B. Get messages
+### As a logged in user I want to check my messages from a particular conversation
+
+### Acceptance Criteria
+- [ ] After navigating to the messages page, when you click on a conversation the messages load on the right side of the page
