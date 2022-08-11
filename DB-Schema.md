@@ -63,6 +63,31 @@
 * `user_id` references `Users`
 * `bunny_id` references `Bunnies`
 
+## Conversations
+|  Column Name  | Data Type     | Details       |
+| ------------- | ------------- | ------------- |
+| id  | INT  | not null, primary key  |
+| creator_id | INT | not null, foreign key |
+| participant_id | INT | not null, foreign key |
+| createdAt  | DATE  | not null  |
+| updatedAt  | DATE  | not null  |
+
+* `creator_id` references `Users`
+* `participant_id` references `Users`
+
+## Messages
+|  Column Name  | Data Type     | Details       |
+| ------------- | ------------- | ------------- |
+| id  | INT  | not null, primary key  |
+| conversation_id | INT | not null, foreign key |
+| sender_id | INT | not null, foreign key |
+| content | TEXT | not null| max length 1,000 |
+| createdAt  | DATE  | not null  |
+| updatedAt  | DATE  | not null  |
+
+* `conversation_id` references `Conversations`
+* `sender_id` references `Users`
+
 
 
 
